@@ -1,0 +1,19 @@
+﻿room_id,room_name,frequency_hz,reference_rt60_s,sabine_rt60_s,eyring_rt60_s,raytracing_rt60_s,sabine_rel_dev_pct,eyring_rel_dev_pct,raytracing_rel_dev_pct,raytracing_r2
+iso354_reverb_chamber,Boş Yankı Odası (ISO 354 Referans),125,8.6,8.864,8.7955,8.7297,3.07,2.27,1.51,1.0
+iso354_reverb_chamber,Boş Yankı Odası (ISO 354 Referans),250,8.35,8.4893,8.4264,8.3696,1.67,0.91,0.23,1.0
+iso354_reverb_chamber,Boş Yankı Odası (ISO 354 Referans),500,4.95,5.1057,5.0448,5.0425,3.15,1.92,1.87,0.9999
+iso354_reverb_chamber,Boş Yankı Odası (ISO 354 Referans),1000,3.92,4.0437,3.9864,3.9818,3.16,1.69,1.58,0.9999
+iso354_reverb_chamber,Boş Yankı Odası (ISO 354 Referans),2000,2.98,3.1492,3.1005,3.1131,5.68,4.04,4.47,0.9999
+iso354_reverb_chamber,Boş Yankı Odası (ISO 354 Referans),4000,1.92,2.1723,2.1434,2.1492,13.14,11.64,11.94,0.9998
+din18041_classroom,Standart Sınıf Modeli (DIN 18041),125,0.78,0.7713,0.7,0.7827,1.12,10.26,0.35,0.9928
+din18041_classroom,Standart Sınıf Modeli (DIN 18041),250,0.62,0.5931,0.5214,0.6811,4.34,15.9,9.85,0.9597
+din18041_classroom,Standart Sınıf Modeli (DIN 18041),500,0.54,0.5061,0.4342,0.6362,6.28,19.59,17.81,0.9039
+din18041_classroom,Standart Sınıf Modeli (DIN 18041),1000,0.52,0.4912,0.4199,0.6016,5.54,19.25,15.69,0.883
+din18041_classroom,Standart Sınıf Modeli (DIN 18041),2000,0.53,0.5084,0.4394,0.6069,4.08,17.09,14.51,0.914
+din18041_classroom,Standart Sınıf Modeli (DIN 18041),4000,0.5,0.4994,0.4378,0.5957,0.12,12.44,19.14,0.9319
+iso3382_auditorium,ISO 3382 Referans Konferans Salonu,125,1.02,1.0369,0.9027,0.9018,1.66,11.5,11.59,0.9938
+iso3382_auditorium,ISO 3382 Referans Konferans Salonu,250,0.9,0.9503,0.8167,0.7789,5.59,9.26,13.46,0.9915
+iso3382_auditorium,ISO 3382 Referans Konferans Salonu,500,0.76,0.758,0.6234,0.5955,0.26,17.97,21.64,0.9494
+iso3382_auditorium,ISO 3382 Referans Konferans Salonu,1000,0.68,0.6814,0.5472,0.5353,0.21,19.53,21.28,0.9488
+iso3382_auditorium,ISO 3382 Referans Konferans Salonu,2000,0.7,0.7095,0.5815,0.6379,1.36,16.93,8.87,0.9703
+iso3382_auditorium,ISO 3382 Referans Konferans Salonu,4000,0.69,0.7293,0.6222,0.5921,5.7,9.83,14.19,0.9699

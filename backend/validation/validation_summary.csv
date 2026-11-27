@@ -1,0 +1,13 @@
+﻿scope,algorithm,rmse_s,mae_s,mean_rel_dev_pct
+Boş Yankı Odası (ISO 354 Referans),Sabine,0.1919,0.184,4.98
+Boş Yankı Odası (ISO 354 Referans),Eyring,0.1425,0.1295,3.75
+Boş Yankı Odası (ISO 354 Referans),Ray-Tracing,0.129,0.111,3.6
+Standart Sınıf Modeli (DIN 18041),Sabine,0.0233,0.0201,3.58
+Standart Sınıf Modeli (DIN 18041),Eyring,0.0907,0.0896,15.76
+Standart Sınıf Modeli (DIN 18041),Ray-Tracing,0.0761,0.069,12.89
+ISO 3382 Referans Konferans Salonu,Sabine,0.0273,0.0199,2.46
+ISO 3382 Referans Konferans Salonu,Eyring,0.1123,0.1094,14.17
+ISO 3382 Referans Konferans Salonu,Ray-Tracing,0.1225,0.1181,15.17
+GENEL ORTALAMA,Sabine,0.1127,0.0747,3.67
+GENEL ORTALAMA,Eyring,0.1171,0.1095,11.22
+GENEL ORTALAMA,3B Ray-Tracing,0.1117,0.0994,10.55
